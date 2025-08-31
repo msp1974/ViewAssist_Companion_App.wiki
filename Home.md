@@ -2,7 +2,9 @@
 
 ## Contents
 * [Getting started](https://github.com/msp1974/ViewAssist_Companion_App/wiki/Getting-Started)
-* [Configuration Options]()
+* [Configuration Options](https://github.com/msp1974/ViewAssist_Companion_App/wiki/Configuration-Options)
+* [Sensors and Controls]()
+* [Diagnostics]()
 * [Working with View Assist]()
 
 ## About View Assist Companion App
