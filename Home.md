@@ -1,0 +1,58 @@
+# Welcome to the View Assist Companion App Wiki!
+
+## Contents
+* [Getting started](https://https://github.com/msp1974/ViewAssist_Companion_App/wiki)
+* [Configuration Options]()
+* [Working with View Assist]()
+
+## About View Assist Companion App
+
+This is an Android application and Home Assistant integration to compliment the amazing [View Assist project by @dinki](https://github.com/dinki/View-Assist). It has been built from the ground up to simplify the setup of devices when using View Assist and provide a lower barrier to entry to get up and running.
+
+### How is this different from existing solutions?
+
+Other solutions have historically been a combination of applications for voice and display requiring quite an involved setup. VACA is a 1-stop shop of voice, media and browser display support providing a simplified setup with just a single Android application install. Built specifically for View Assist (but can also work without it) also means that it provides the features and capabilities needed to support this project, without having to piece other solutions together.
+
+### So what does it do?
+
+The integration and Android application together have the following features:
+
+- Supports discovery in HA for easy setup
+- Provides support for voice integration, sound and display to a HA server setup
+- Voice features:
+  * On device wake word removing network streaming and the need for open wake word or similar
+  * Choose from 6 different wake words
+  * Choose from 4 different wake word detection sounds (or no sound)
+- Display features:
+  * Auto loading of HA dashboard without config
+  * Control screen brightness and auto brightness
+  * Control always on screen
+  * Set light/dark mode
+- Provides Media player
+- Provides volume controls for voice and music
+- Provides sensors available on the device (all subject to device support)
+  * Battery
+  * Battery charging
+  * Light level
+- Provides sensors for voice commands and responses
+- Provides in app updates for new versions (from v0.4.0 onward)
+- And much more!
+
+### Will it work for me?
+
+It has been tested on the following devices:
+
+- Lenovo ThinkSmart View
+- Lenovo Smart Display 10"
+- Lenovo Smart Clock 2
+- Samsung S24
+
+And known to work on from our community (by no means exhaustive)
+
+- Amazon Fire 8 (2021)
+- Amazon Fire 10 (2022)
+- Sonoff NSPanel Pro
+
+If you are using a different device and have issues, please log an issue in the repository and we will do our best to solve it with you.
+
+
