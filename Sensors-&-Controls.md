@@ -1,5 +1,3 @@
-# Sensors & Controls
-
 Besides the many configuration options, View Assist Companion App provides a number of HA sensor and control entities.
 
 ## Controls
