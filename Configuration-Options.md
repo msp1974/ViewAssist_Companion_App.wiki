@@ -1,0 +1,53 @@
+# Configuration Options
+
+There are a number of configuration options available in View Assist Companion App. It should work well with the default settings, but below is what each one does.
+
+## Configuration
+
+> [!NOTE]
+> Due to the variation in device specifications and HA setups, not all setups will support all configuration options.  See our section on known device limitations
+
+### Assistant
+Allows you to select a specific Voice Assistant from your setup in HA for this device.  Or leave on preferred to use your default.
+
+### Auto brightness
+The turns on/off the auto brightness (sometimes called adaptive brightness) setting on your device.
+
+### Dark mode
+This sets your HA theme to dark mode (check your theme supports this)
+
+### Ducking volume
+Set the volume level the device will reduce any playing music to during a voice conversation/interaction/notification etc
+
+### Finished speaking detection
+Once the wake word has been detected the device send your spoken commands to your chosen conversation engine (as configured in your Voice Assistants settings in HA).  This determines the setting it will use to decide when you have finihsed speaking the command.
+
+### Keep screen on
+Prevent the screen from going to sleep when the app is in the foreground.  Switching it off will allow the device to sleep according to its display sleep settings.
+
+### Mic gain
+This will increase or reduce the microphone gain level when sending audio to HA after the wake word has been detected.  In most cases, leaving this set to 0 should be fine but you can adjust it if your conversation engine does not accurately understand what you are saying.
+
+### Music volume
+Sets the media volume on the device (the stream the media player uses when playing music.  Media player announcements use the voice volume)
+
+### Noise suppression level
+Attempts to remove noise in the received audio (after wake word has been detected) to improve understanding.  In most cases leave this off but you can adjust to try and improve understanding of your issued command.
+
+### Screen brightness
+This adjusts the brightness level of your screen.  There is a lot of variation in how this is implemented across different devices.  On some devices, setting to 0 will turn the screen off and on others it will only redcue the brightness to a lower level. Also, some devices will not adjust the brightness level when Auto brightness is set, whereas others will.
+
+### Swipe to refresh
+This enables a swipe down on the device screen to reload the browser page.
+
+### Voice volume
+This sets the notification volume of your device (the stream that all voice responses/announcements use).
+
+### Wake word
+Sets which wake word you want your device to response to.
+
+### Wake word sound
+Sets the sound your device will make when the wake word is detected
+
+### Wake word threshold
+Sets the accuracy level required by the wake word detection algorithm before deciding the wake word was spoken.  Make this higher if you get too many false detections and lower if you struggle to wake the device.  See the On screen diagnostics section for info on help to set this.
