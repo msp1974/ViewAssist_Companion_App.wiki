@@ -1,7 +1,7 @@
 # Welcome to the View Assist Companion App Wiki!
 
 ## Contents
-* [Getting started](https://github.com/msp1974/ViewAssist_Companion_App/wiki/Getting-Started)
+* [Getting started / Installation](https://github.com/msp1974/ViewAssist_Companion_App/wiki/Getting-Started)
 * [Configuration Options](https://github.com/msp1974/ViewAssist_Companion_App/wiki/Configuration-Options)
 * [Sensors and Controls](https://github.com/msp1974/ViewAssist_Companion_App/wiki/Sensors-&-Controls)
 * [Diagnostics]()
