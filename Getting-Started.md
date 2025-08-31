@@ -13,4 +13,7 @@ As is common with new custom integrations, it can take a little while to be full
 
 ### Android Application
 
+> [!IMPORTANT]
+> Ensuring the version of the app you are running on your devices and the version of the VACA integration are the same is important for a reliable experience.
+
 The app is not currently available in the Play store but can be downloaded from assets in the latest release found [here](https://github.com/msp1974/ViewAssist_Companion_App/releases/latest)
