@@ -5,7 +5,8 @@
 * [Configuration Options](https://github.com/msp1974/ViewAssist_Companion_App/wiki/Configuration-Options)
 * [Sensors and Controls](https://github.com/msp1974/ViewAssist_Companion_App/wiki/Sensors-&-Controls)
 * [Diagnostics](https://github.com/msp1974/ViewAssist_Companion_App/wiki/Diagnostics)
-* [Working with View Assist]()
+* [Working with View Assist](https://github.com/msp1974/ViewAssist_Companion_App/wiki/Working-with-View-Assist)
+* [FAQs]()
 
 ## About View Assist Companion App
 
