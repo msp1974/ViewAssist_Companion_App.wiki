@@ -24,3 +24,8 @@ This is a future ambition but for now it is limited to those listed and built in
 ### Can I use a custom wake word sound
 
 See above answer!
+
+---
+
+### I can't find the source code for the Android app
+This is held in a different repository from the integration and can be found [here](https://github.com/msp1974/ViewAssistCompanionApp)
