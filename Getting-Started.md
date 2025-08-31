@@ -1,5 +1,3 @@
-# Getting Started
-
 ## Installation
 
 There are 2 components to this solution, a HA custom integration and an Android application.
