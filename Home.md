@@ -1,7 +1,7 @@
 # Welcome to the View Assist Companion App Wiki!
 
 ## Contents
-* [Getting started](https://https://github.com/msp1974/ViewAssist_Companion_App/wiki)
+* [Getting started](https://github.com/msp1974/ViewAssist_Companion_App/wiki/Getting-Started)
 * [Configuration Options]()
 * [Working with View Assist]()
 
