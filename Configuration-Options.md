@@ -1,5 +1,3 @@
-# Configuration Options
-
 There are a number of configuration options available in View Assist Companion App. It should work well with the default settings, but below is what each one does.
 
 ## Configuration
