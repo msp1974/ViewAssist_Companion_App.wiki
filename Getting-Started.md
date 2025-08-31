@@ -2,7 +2,13 @@
 
 There are 2 components to this solution, a HA custom integration and an Android application.
 
+> [!NOTE]
+> It is recommended to install the integration first before installing the app on your devices.
+
 > [!IMPORTANT]
+> If you have previously used other applications such as Hassmic, Stream Assist, Fully Kiosk etc on your device, it is advisable to remove these first to prevent potential issues caused by apps competing for device resources ie the mic.
+
+> [!NOTE]
 > If you intend to use with View Assist, you will need the at least the 2025.7 version of the View Assist integration which has support for VACA to be able to select the microphone entity when setting up the device in View Assist
 
 ### Custom Integration
