@@ -1,5 +1,10 @@
 We have added a feature to provide an overlay on the screen, displaying microphone audio level and wake word detection value to aide with voice issues - be it not hearing wake word, too many false positives, poor interpretation of commands or just pure geeky interest!
 
+<p align="center">
+  <img width="416" height="123" alt="image" src="https://github.com/user-attachments/assets/38b41e8a-2650-48fd-9184-8020c3305c9d" />
+</p>
+
+
 This feature can be enabled/disabled using the `On screen diagnostics` switch entity in the VACA integration device.
 
 Please read the below to understand what this is showing you.
