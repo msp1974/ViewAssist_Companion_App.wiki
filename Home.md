@@ -48,8 +48,10 @@ It has been tested on the following devices:
 
 - Lenovo ThinkSmart View
 - Lenovo Smart Display 10"
-- Lenovo Smart Clock 2
+- Lenovo Smart Clock 2 (some out of memory issues reported)
 - Samsung S24
+- Samsung Tab6
+- Xiaomi Smart Clock
 
 And known to work on from our community (by no means exhaustive)
 
