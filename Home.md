@@ -6,6 +6,7 @@
 * [Sensors and Controls](https://github.com/msp1974/ViewAssist_Companion_App/wiki/Sensors-&-Controls)
 * [Diagnostics](https://github.com/msp1974/ViewAssist_Companion_App/wiki/Diagnostics)
 * [Working with View Assist](https://github.com/msp1974/ViewAssist_Companion_App/wiki/Working-with-View-Assist)
+* [Custom wake words](https://github.com/msp1974/ViewAssist_Companion_App/wiki/Custom-Wake-Words)
 * [FAQs](https://github.com/msp1974/ViewAssist_Companion_App/wiki/FAQs)
 
 ## About View Assist Companion App
