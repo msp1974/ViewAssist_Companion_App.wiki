@@ -52,3 +52,6 @@ Sets the sound your device will make when the wake word is detected
 
 ### Wake word threshold
 Sets the accuracy level required by the wake word detection algorithm before deciding the wake word was spoken.  Make this higher if you get too many false detections and lower if you struggle to wake the device.  See the On screen diagnostics section for info on help to set this.
+
+### Zoom (v0.6.0+)
+This will allow changing the default zoom level of views.  Only really has an effect on views that are not part of VA and on the menu/tab bar.  Set to 0 to use the HA viewport settings (default zoom level).
