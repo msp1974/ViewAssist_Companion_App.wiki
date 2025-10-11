@@ -17,13 +17,13 @@ There is some variation here with how devices will turn on/off their screens.
 
 ### Can I use a custom wake word
 
-This is a future ambition but for now it is limited to those listed and built into the app
+v0.6.0 will bring the ability to download a custom onnx wake word file to your device and select that in HA as your devices wake word.  
 
 ---
 
 ### Can I use a custom wake word sound
 
-See above answer!
+This is on the roadmap but custom wake word was the priority which will be in v0.6.0+.
 
 ---
 
