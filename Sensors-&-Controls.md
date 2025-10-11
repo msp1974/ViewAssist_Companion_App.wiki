@@ -20,9 +20,6 @@ Refresh the browser on the device to reload the page.  Same as the swipe to refr
 ### Wake
 Wake the device.  Same as the device detecting the wake word but without needing to say the wake word.  Once woken, you can issue a voice command to the device.
 
-### Zoom (v0.6.0+)
-This will allow changing the default zoom level of views.  Only really has an effect on views that are not part of VA and on the menu/tab bar.  Set to 0 to use the HA viewport settings (default zoom level).
-
 
 ## Sensors
 
