@@ -14,6 +14,13 @@ The file needs to be stored on your device and needs to be located in a folder c
 ### Step 2b - Load this onto your VACA device - **Android 10 and above**
 The file needs to be stored on your device and needs to be located in a folder called `vaca` (all lowercase) within the applications file folder.  If you are using adb or similar to copy the file this should be located at `data/data/com.msp1974.vacompanion/files/vaca`.
 
+In order to create the folder and copy the file there, follow these steps with adb.  Obviously replace the file name specified wiht the one you are copying from your machine. 
+```
+adb shell "run-as com.msp1974.vacompanion mkdir /data/data/com.msp1974.vacompanion/files/vaca"
+adb push /path/to/hey_robot.onnx /data/local/tmp/
+adb shell "run-as com.msp1974.vacompanion cp /data/local/tmp/hey_robot.onnx /data/data/com.msp1974.vacompanion/files/vaca/"
+```
+
 ### Step 3 - Make available in the HA selector
 Once you have saved the file into that directory, you will need to refresh the list of available wake words.  This can be done by using the reload option on the instance in Devices & Services -> VACA, restarting the app on the device or restarting HA (which ever you find easiest to do).  Your custom wake word should now appear in the drop down selector for wake words on that device and allow you to select it for use.
 
