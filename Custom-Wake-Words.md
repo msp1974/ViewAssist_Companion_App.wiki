@@ -22,7 +22,7 @@ adb shell "run-as com.msp1974.vacompanion cp /data/local/tmp/hey_robot.onnx /dat
 ```
 
 ### Step 3 - Make available in the HA selector
-Once you have saved the file into that directory, you will need to refresh the list of available wake words.  This can be done by using the reload option on the instance in Devices & Services -> VACA, restarting the app on the device or restarting HA (which ever you find easiest to do).  Your custom wake word should now appear in the drop down selector for wake words on that device and allow you to select it for use.
+Once you have saved the file into that directory, you finally need to reload the devices config in order to update the list of available wake words.  This can be done by using the reload option on the instance in Devices & Services -> VACA, restarting the app on the device or restarting HA (which ever you find easiest to do).  Your custom wake word should now appear in the drop down selector for wake words on that device and allow you to select it for use.
 
 To use your wake word on multiple devices, you will need to repeat this process for each device.
 
