@@ -14,7 +14,7 @@ The file needs to be stored on your device and needs to be located in a folder c
 ### Step 2b - Load this onto your VACA device - **Android 10 and above**
 The file needs to be stored on your device and needs to be located in a folder called `vaca` (all lowercase) within the applications file folder.  If you are using adb or similar to copy the file this should be located at `data/data/com.msp1974.vacompanion/files/vaca`.
 
-In order to create the folder and copy the file there, follow these steps with adb.  Obviously replace the file name specified with the one you are copying from your machine. 
+In order to create the folder and copy the file there, follow these steps with adb.  Obviously replace the file name specified with the one you are copying from your machine. For subsequent files you wish to load, you can skip the first step of creating the directory.
 ```
 adb shell "run-as com.msp1974.vacompanion mkdir /data/data/com.msp1974.vacompanion/files/vaca"
 adb push /path/to/hey_robot.onnx /data/local/tmp/
