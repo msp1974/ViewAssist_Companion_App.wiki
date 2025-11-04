@@ -58,6 +58,8 @@ And known to work on from our community (by no means exhaustive)
 - Amazon Fire 8 (2021)
 - Amazon Fire 10 (2022)
 - Sonoff NSPanel Pro
+- Samsung Galaxy Tab A8
+- Surface Duo 2
 
 If you are using a different device and have issues, please log an issue in the repository and we will do our best to solve it with you.
 
