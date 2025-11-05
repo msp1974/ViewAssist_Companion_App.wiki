@@ -38,6 +38,9 @@ Attempts to remove noise in the received audio (after wake word has been detecte
 ### Screen brightness
 This adjusts the brightness level of your screen.  There is a lot of variation in how this is implemented across different devices.  On some devices, setting to 0 will turn the screen off and on others it will only redcue the brightness to a lower level. Also, some devices will not adjust the brightness level when Auto brightness is set, whereas others will.
 
+### Screen on with wake word
+If your screen is off, when the wake word is detected, the screen will be turned on.  How long it stays on for is controlled by Keep screen on setting, the display timeout setting on your device or use of the Sleep screen button.
+
 ### Swipe to refresh
 This enables a swipe down on the device screen to reload the browser page.
 
