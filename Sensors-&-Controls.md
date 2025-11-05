@@ -17,8 +17,14 @@ Mute the microphone on the device.
 ### Refresh
 Refresh the browser on the device to reload the page.  Same as the swipe to refresh but can be done without touching the device.
 
+### Sleep screen
+Turn the devices screen off
+
 ### Wake
 Wake the device.  Same as the device detecting the wake word but without needing to say the wake word.  Once woken, you can issue a voice command to the device.
+
+### Wake screen
+Turn the devices screen on
 
 
 ## Sensors
