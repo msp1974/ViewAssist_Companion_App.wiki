@@ -39,13 +39,19 @@ Once you have logged in to Home Assistant on your device, it will display your d
 
 Only when you have reached this stage, can you add your device to View Assist.
 
+---
+
 ### I cannot find my device when trying to add it to View Assist
 You have been too eager to play and not read the instructions or the above text carefully! I know it's exciting but, just like flat pack furniture, if you don't read the instructions properly, you will spend all day on it and still end up with a big pile of bits on the floor!
 
 The VACA app needs the VACA integration to be installed in Home Assistant and your device added to it.  This is not the same as the View Assist integration.  Go back to the top of this page and try again.
 
+---
+
 ### I have added my device to the VACA integration, it is displaying the dashboard but still cannot select it to add to View Assist
 View Assist (and Home Assistant too) uses a lot of javascript to create the user experience.  It is common for people to repurpose old devices to use as their device for VACA (which is great and saves these going to landfill) but sometimes they have old software.  A key component to VACA is the Android Webview component. Old versions of this component do not support the necessary javascript to make this work.  We recommnd the latest version available for your device but this should be an absolute minimum of 87.xx.xx.xx and a recommended minimum of 110.xx.xx.xx.  You can update your webview from the Google Play store or sites like APK Mirror.
+
+---
 
 ### I have followed these instructions, read all the troubleshooting but still can't get it to work!
 Don't worry.  We want you to enjoy using this app and integration and help is never far away.  The best place to find like minded people willing to help you get going is on our [Discord channel](https://discord.com/channels/1241796965344481440/1396544911947337829).
