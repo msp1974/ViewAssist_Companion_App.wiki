@@ -24,7 +24,27 @@ As is common with new custom integrations, it can take a little while to be full
 
 The app is not currently available in the Play store but can be downloaded from assets in the latest release found [here](https://github.com/msp1974/ViewAssist_Companion_App/releases/latest)
 
-## Troubleshooting Install
+# Configuration
+
+Once you have the components installed, setup is fairly easy.
+
+The first thing you should notice when you go to Settings -> Devices & Services to add your VACA device is that it has already discovered it for you.
+
+<img width="536" height="288" alt="image" src="https://github.com/user-attachments/assets/9863f81c-7e2d-4cb9-9e2e-0cf72c910dc3" />
+
+Click add here and you will be taken to a setup Wizard with a few configuration steps.  Once these steps are complete and you have logged your device into Home Assistant, your device is now setup and ready to be added to View Assist.
+
+**My device is not being discovered**
+
+Some network setups will block the mDns traffic needed to do this discovery.  As long as your device is showing the 'Waiting connection' blue screen, you can just add your device manually.
+
+From the same screen, click Add Integration, search for View Assist Companion App and select it.  You will be prompted to enter the IP address and Port of your device.  These are displayed on the 'Waiting connection' screen of your device.  Enter these here and click submit.  If these details are correct, you will be taken to the setup wizard, your device will play a welcome tune and the blue 'Waiting for connection' screen will change to the Home Assistant login page.
+
+
+
+
+
+# Troubleshooting Install
 
 If you have correctly installed and setup this integration for the first time, you should expect your device to be displaying the Home Assistant login page. If it is displaying the 'Waiting for connection' screen, it is likley you have not correctly added the device to the VACA integration.
 
