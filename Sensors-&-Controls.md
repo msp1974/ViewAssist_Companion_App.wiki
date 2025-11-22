@@ -29,14 +29,29 @@ Turn the devices screen on
 
 ## Sensors
 
+### Battery
+Shows battery charge level on devices with batteries.
+
+### Batter charging
+Shows if the battery is charging on devices with batteries.
+
+### Current path
+Shows the current url path of the devices webview
+
 ### Intent
 Shows the resulting intent detail of the issued command.  The attributes of this sensor show detail of affected entities etc.
+
+### Last motion
+Shows the last time motion was detected.  Requires motion detection to be supported on the device and enabled.  See motion detection config setting for more info.
 
 ### Light level
 The detected light level from your device.  This can be used in automations that depend on light or dark in a room.
 
 ### Orientation
 The orientation of the device.  This can be used to display a different dashboard depending on the device orientation.
+
+### Screen
+Shows the current status of the screen, either on or off.  Note: On some devices when using the sleep screen button, the screen will go black but it can take 10-15s to actually turn off.  This sensor may exhibit a delay in registering a screen off event on this basis.
 
 ### STT
 The speach to text sensor.  Displays the last issued voice command as heard by your chosen STT engine.
