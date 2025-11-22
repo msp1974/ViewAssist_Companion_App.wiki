@@ -45,6 +45,8 @@ The integration and Android application together have the following features:
 
 ### Will it work for me?
 
+VACA should run on most Android devices with Android 8 and above.  It is highly recommended to have the device permanently powered as the on device wake word and camera motion detection will drain your battery quite quickly.
+
 It has been tested on the following devices:
 
 - Lenovo ThinkSmart View
@@ -58,10 +60,12 @@ And known to work on from our community (by no means exhaustive)
 
 - Amazon Fire 8 (2021)
 - Amazon Fire 10 (2022)
-- Amazon Echo Show 5 (needs LineageOS loaded)
-- Amazon Echo Show 8 (needs LineageOS loaded)
+- Amazon Echo Show 5*
+- Amazon Echo Show 8*
 - Sonoff NSPanel Pro
 - Samsung Galaxy Tab A8
 - Surface Duo 2
+
+* - These require LineageOS loading on them.  The OS build is still fairly new and could experience stability issues.
 
 If you are using a different device and have issues, please log an issue in the repository and we will do our best to solve it with you.
