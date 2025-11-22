@@ -23,11 +23,11 @@ Set the volume level the device will reduce any playing music to during a voice 
 ### Finished speaking detection
 Once the wake word has been detected the device send your spoken commands to your chosen conversation engine (as configured in your Voice Assistants settings in HA).  This determines the setting it will use to decide when you have finihsed speaking the command.
 
-### Keep screen on
-Prevent the screen from going to sleep when the app is in the foreground.  Switching it off will allow the device to sleep according to its display sleep settings.
-
 ### Mic gain
 This will increase or reduce the microphone gain level when sending audio to HA after the wake word has been detected.  In most cases, leaving this set to 0 should be fine but you can adjust it if your conversation engine does not accurately understand what you are saying.
+
+### Motion detection (v0.8.0+ if device has a camera)
+This enables the device to use its camera to detection motion in a room.  The range of detection will vary from device to device due to the different cameras but should be fairly successful within about 3-4m of the device.  A last movement sensor is provided and you can also enable wake on motion to wake the device when motion is detected.
 
 ### Music volume
 Sets the media volume on the device (the stream the media player uses when playing music.  Media player announcements use the voice volume)
@@ -35,8 +35,20 @@ Sets the media volume on the device (the stream the media player uses when playi
 ### Noise suppression level
 Attempts to remove noise in the received audio (after wake word has been detected) to improve understanding.  In most cases leave this off but you can adjust to try and improve understanding of your issued command.
 
+### Screen always on
+Prevent the screen from going to sleep when the app is in the foreground.  Switching it off will allow the device to sleep according to its display sleep settings.
+
 ### Screen brightness
 This adjusts the brightness level of your screen.  There is a lot of variation in how this is implemented across different devices.  On some devices, setting to 0 will turn the screen off and on others it will only redcue the brightness to a lower level. Also, some devices will not adjust the brightness level when Auto brightness is set, whereas others will.
+
+### Screen on with bump (v0.8.0+ and only devices with accelerometer)
+Due to many devices turning off the touch screen when in sleep mode, this attempts to make a wake on touch sensor.  It uses the devices accelerometer to detect the motion from a 'bump' on the device.  This may not work well with wall mounted or other fixed devices as they may not move enough to register a bump.
+
+### Screen on with motion (v0.8.0+ and only on devices with camera support)
+If motion is detected and the screen is off, it will wake up.  Requires that motion detection also be enabled.
+
+### Screen on with proximity (v0.8.0+ and only devices with proximity sensors)
+Many Android devices have proximity sensors.  They are the sensors that turn your screen off when you put your phone to your ear during a call.  Similar to the wake on bump function, we utilise this sensor to create a wake up action if your hand goes near the device due to the inability to wake by touch screen.
 
 ### Screen on with wake word
 If your screen is off, when the wake word is detected, the screen will be turned on.  How long it stays on for is controlled by Keep screen on setting, the display timeout setting on your device or use of the Sleep screen button.
