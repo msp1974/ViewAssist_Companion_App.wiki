@@ -58,6 +58,8 @@ And known to work on from our community (by no means exhaustive)
 
 - Amazon Fire 8 (2021)
 - Amazon Fire 10 (2022)
+- Amazon Echo Show 5 (needs LineageOS loaded)
+- Amazon Echo Show 8 (needs LineageOS loaded)
 - Sonoff NSPanel Pro
 - Samsung Galaxy Tab A8
 - Surface Duo 2
