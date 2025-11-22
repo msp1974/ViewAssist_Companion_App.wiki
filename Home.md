@@ -26,7 +26,7 @@ The integration and Android application together have the following features:
 - Provides support for voice integration, sound and display to a HA server setup
 - Voice features:
   * On device wake word removing network streaming and the need for open wake word or similar
-  * Choose from 6 different wake words (plus add your own)
+  * Choose from 6 different wake words ([plus add your own](https://github.com/msp1974/ViewAssist_Companion_App/wiki/Custom-Wake-Words))
   * Choose from 4 different wake word detection sounds (or no sound)
 - Display features:
   * Auto loading of HA dashboard without config
