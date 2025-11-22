@@ -9,6 +9,7 @@
 * [Custom Wake Words](https://github.com/msp1974/ViewAssist_Companion_App/wiki/Custom-Wake-Words)
 * [FAQs](https://github.com/msp1974/ViewAssist_Companion_App/wiki/FAQs)
 
+
 ## About View Assist Companion App
 
 This is an Android application and Home Assistant integration to compliment the amazing [View Assist project by @dinki](https://github.com/dinki/View-Assist). It has been built from the ground up to simplify the setup of devices when using View Assist and provide a lower barrier to entry to get up and running.
@@ -62,5 +63,3 @@ And known to work on from our community (by no means exhaustive)
 - Surface Duo 2
 
 If you are using a different device and have issues, please log an issue in the repository and we will do our best to solve it with you.
-
-
