@@ -66,6 +66,6 @@ And known to work on from our community (by no means exhaustive)
 - Samsung Galaxy Tab A8
 - Surface Duo 2
 
-* - These require LineageOS loading on them.  The OS build is still fairly new and could experience stability issues.
+\* These require LineageOS loading on them.  The OS build is still fairly new and could experience stability issues.
 
 If you are using a different device and have issues, please log an issue in the repository and we will do our best to solve it with you.
