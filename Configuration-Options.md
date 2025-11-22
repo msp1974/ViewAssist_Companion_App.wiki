@@ -57,6 +57,9 @@ Many Android devices have proximity sensors.  They are the sensors that turn you
 ### Screen on with wake word
 If your screen is off, when the wake word is detected, the screen will be turned on.  How long it stays on for is controlled by Keep screen on setting, the display timeout setting on your device or use of the Sleep screen button.
 
+### Screen timeout
+How long to wait before automatically turning the screen off.  For this to work, Screen always on must be turned off.
+
 ### Swipe to refresh
 This enables a swipe down on the device screen to reload the browser page.
 
