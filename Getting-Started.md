@@ -74,5 +74,10 @@ View Assist (and Home Assistant too) uses a lot of javascript to create the user
 
 ---
 
+### I am getting a 404 error instead of displaying my dashboard
+VACA uses the configured local url in Home Assistant if available.  Sometimes this is set wrong (often if you have SSL setup for HA).  Go into Settings -> System -> Network and ensure that your local url is correctly set to how the app should reach your Home Assistant server.
+
+---
+
 ### I have followed these instructions, read all the troubleshooting but still can't get it to work!
 Don't worry.  We want you to enjoy using this app and integration and help is never far away.  The best place to find like minded people willing to help you get going is on our [Discord channel](https://discord.com/channels/1241796965344481440/1396544911947337829).
