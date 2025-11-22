@@ -2,6 +2,10 @@ There are a number of configuration options available in View Assist Companion A
 
 ## Configuration
 
+<img width="328" height="650" alt="image" src="https://github.com/user-attachments/assets/164b4f1a-ec70-4a3e-8e08-a79770fdded5" />
+<img width="328" height="642" alt="image" src="https://github.com/user-attachments/assets/9e54578b-390e-4eb2-afad-33e3c5d73091" />
+
+
 > [!NOTE]
 > Due to the variation in device specifications and HA setups, not all setups will support all configuration options.  See our section on known device limitations
 
