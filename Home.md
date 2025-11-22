@@ -26,12 +26,13 @@ The integration and Android application together have the following features:
 - Provides support for voice integration, sound and display to a HA server setup
 - Voice features:
   * On device wake word removing network streaming and the need for open wake word or similar
-  * Choose from 6 different wake words
+  * Choose from 6 different wake words (plus add your own)
   * Choose from 4 different wake word detection sounds (or no sound)
 - Display features:
   * Auto loading of HA dashboard without config
   * Control screen brightness and auto brightness
-  * Control always on screen
+  * Control screen with screen always on, timeout, on/off
+  * Turn screen on with motion, proximity, bump
   * Set light/dark mode
 - Provides Media player
 - Provides volume controls for voice and music
@@ -39,8 +40,9 @@ The integration and Android application together have the following features:
   * Battery
   * Battery charging
   * Light level
+  * Motion
 - Provides sensors for voice commands and responses
-- Provides in app updates for new versions (from v0.4.0 onward)
+- Provides in app updates for new versions
 - And much more!
 
 ### Will it work for me?
