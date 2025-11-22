@@ -3,7 +3,7 @@
 **There are 2 parts to the View Assist Companion App solution, a Home Assistant custom integration (known as VACA integration) and an Android application (known as VACA app).  The VACA integration is not the same thing as the View Assist integration and to use your device with View Assist, you will also need to install the [View Assist integration](https://github.com/dinki/view_assist_integration).  See the Troubleshooting section below if you have issues.**
 
 > [!IMPORTANT]
-> If you have previously used other applications such as Hassmic, Stream Assist, Fully Kiosk etc on your device, it is advisable to remove these first to prevent potential conflict issues caused by apps competing for device resources ie the microphone.
+> If you have previously used other applications such as Hassmic, Stream Assist, Fully Kiosk etc on your device, it is advisable to remove these first to prevent potential conflict issues caused by apps competing for device resources ie the microphone, camera etc.
 
 ## VACA Home Assistant Integration
 
