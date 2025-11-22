@@ -2,6 +2,8 @@ Besides the many configuration options, View Assist Companion App provides a num
 
 ## Controls
 
+<img width="336" height="577" alt="image" src="https://github.com/user-attachments/assets/8a628cd7-d4a4-4a37-abf3-ea0130d6be3d" />
+
 ### Alarm (v0.6.0+)
 This enables/disables the inbuilt alarm sound on the VACA app.  It is primarily designed for use with automations for things like timers but can be used however you wish.
 
@@ -28,6 +30,8 @@ Turn the devices screen on
 
 
 ## Sensors
+
+<img width="332" height="620" alt="image" src="https://github.com/user-attachments/assets/44f7db39-95a0-45d4-a092-593684a92c3e" />
 
 ### Battery
 Shows battery charge level on devices with batteries.
