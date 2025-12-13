@@ -5,6 +5,6 @@ We see a lot of people who have setup SSL or put some sort of proxy in front of 
 
 ## My device does not detect the wake word well / my mic level is very low in detect mode
 
-It is a common misconception (when looking at the diagnostics overlay) that a mic level of 1-2 when saying the wake word is causing you a problem with detection.  In all our testing this has not been the case (and we test on most of the devices that people complain about this isuse on).  It is also a misconception that adjusting the gain should improve the perceived issue.  This is not the case.
+It is a common misconception (when looking at the diagnostics overlay) that a mic level of 1-2 when saying the wake word is causing you a problem with detection.  In all our testing this has not been the case (and we test on most of the devices that people complain about this issue on).  It is also a misconception that adjusting the gain should improve the perceived issue.  This is not the case.
 
 Please read the [diagnostics page](https://github.com/msp1974/ViewAssist_Companion_App/wiki/Diagnostics) for an explanaition of the mic level.  We also find that the majority of issues with wake word detection are caused by the choice of wake word and the accent of the person.  We rely on the wake words trained by the OpenWakeWord team and they can be very variable in quality of non english speaking accents.  We find that Hey Jarvis is the best wake word by far for all round detection, so try with that one and see how you get on.
