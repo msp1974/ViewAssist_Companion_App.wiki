@@ -80,4 +80,4 @@ VACA uses the configured local url in Home Assistant if available.  Sometimes th
 ---
 
 ### I have followed these instructions, read all the troubleshooting but still can't get it to work!
-Don't worry.  We want you to enjoy using this app and integration and help is never far away.  The best place to find like minded people willing to help you get going is on our [Discord channel](https://discord.com/channels/1241796965344481440/1396544911947337829).
+Don't worry.  We want you to enjoy using this app and integration and help is never far away.  The best place to find like minded people willing to help you get going is on our [Discord channel](https://discord.gg/nvNVHWPtz).
