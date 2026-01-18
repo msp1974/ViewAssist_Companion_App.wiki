@@ -11,6 +11,7 @@
 
 ## Specific Help Topics
 * [Wake Word Detection & Voice Recognition](https://github.com/msp1974/ViewAssist_Companion_App/wiki/Wake-Word-Detection-&-Voice-Recognition)
+* [Changing the Device UUID](https://github.com/msp1974/ViewAssist_Companion_App/wiki/Changing-Device-UUID)
 
 
 ## About View Assist Companion App
