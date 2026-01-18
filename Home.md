@@ -9,6 +9,9 @@
 * [Custom Wake Words](https://github.com/msp1974/ViewAssist_Companion_App/wiki/Custom-Wake-Words)
 * [FAQs](https://github.com/msp1974/ViewAssist_Companion_App/wiki/FAQs)
 
+## Specific Help Topics
+* [Wake Word Detection & Voice Recognition](https://github.com/msp1974/ViewAssist_Companion_App/wiki/Wake-Word-Detection-&-Voice-Recognition)
+
 
 ## About View Assist Companion App
 
