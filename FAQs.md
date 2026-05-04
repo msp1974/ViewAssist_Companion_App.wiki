@@ -7,15 +7,20 @@ Try adjusting the wake word threshold. It is default set to 6 but play around wi
 
 ### Can I use a custom wake word
 
-v0.6.0 will bring the ability to download a custom onnx wake word file to your device and select that in HA as your devices wake word.  
+You can utilise a custom wake word for OpenWakeWord but not yet for MicroWakeWord.  We exptect to provide a simple method to allow this for both in 0.12.0 release.
 
 ---
 
 ### Can I use a custom wake word sound
 
-This is on the roadmap but custom wake word was the priority which will be in v0.6.0+.
+This is on the roadmap and will probably be in the 0.12.0 release.
 
 ---
 
 ### I can't find the source code for the Android app
 This is held in a different repository from the integration and can be found [here](https://github.com/msp1974/ViewAssistCompanionApp)
+
+---
+
+### Can I launch an app on my Android device via VACA?
+Yes, in the same function method as HACA supports.  See this PR for details - https://github.com/msp1974/ViewAssistCompanionApp/pull/8
