@@ -16,7 +16,7 @@ Allows you to select a specific Voice Assistant from your setup in HA for this d
 The turns on/off the auto brightness (sometimes called adaptive brightness) setting on your device.
 
 ### Continue Conversation (v0.4.0+)
-If the response from your conversation engine ends in a ?, this setting will keep the conversation going without having to re-iterate the wake word
+When enabled, continue conversation will always restart listening after every interaction and timeout after 5s if no further command.  With it turned off, if the response is a question, VACA will continue to listen for a response, but if the response is not a question, the interaction will end.
 
 ### Dark mode
 This sets your HA theme to dark mode (check your theme supports this)
