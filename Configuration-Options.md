@@ -69,6 +69,9 @@ This sets the notification volume of your device (the stream that all voice resp
 ### Wake word
 Sets which wake word you want your device to response to.
 
+### Wake word engine
+There are 2 main wake word engine solutions (OpenWakeWord by dscripka and MicroWakeWord by the Open Home Foundation and adapted for Android by brownard).  They both have pros and cons but fundamentally, if you have a lower power device, MicroWakeWord uses about 25% of the cpu of OpenWakeWord.  Give both a try and see which is best for you, balancing detection and false detections.
+
 ### Wake word sound
 Sets the sound your device will make when the wake word is detected
 
