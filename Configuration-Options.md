@@ -89,7 +89,7 @@ This sets the notification volume of your device (the stream that all voice resp
 Sets which wake word you want your device to response to.  Custom wake words will also appear in this list when added to the device.  See Custom Files in this wiki
 
 ### Wake word engine
-There are 2 main wake word engine solutions (OpenWakeWord by dscripka and MicroWakeWord by the Open Home Foundation and adapted for Android by brownard).  They both have pros and cons but fundamentally, if you have a lower power device, MicroWakeWord uses about 25% of the cpu of OpenWakeWord.  Give both a try and see which is best for you, balancing detection and false detections.  It is expected that OopenWakeWord using Onnx will be removed in a future version but OpenWakeWord using TFlite will continue to be supported.  This is due to the size and memory use issues of onnx engine on lower spec devices.
+There are 2 main wake word engine solutions (OpenWakeWord by dscripka and MicroWakeWord by the Open Home Foundation and adapted for Android by brownard).  They both have pros and cons but fundamentally, if you have a lower power device, MicroWakeWord uses about 25% of the cpu of OpenWakeWord.  Give both a try and see which is best for you, balancing detection and false detections.  It is expected that OpenWakeWord using Onnx will be removed in a future version but OpenWakeWord using TFlite will continue to be supported.  This is due to the size and memory use issues of onnx engine on lower spec devices.
 
 ### Wake word sound
 Sets the sound your device will make when the wake word is detected.  This supports custom files.  See Custom Files in this wiki
