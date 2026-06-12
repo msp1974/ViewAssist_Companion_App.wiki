@@ -11,7 +11,7 @@ There are a number of configuration options available in View Assist Companion A
 > Due to the variation in device specifications and HA setups, not all setups will support all configuration options.  See our section on known device limitations
 
 ### Alarm sound
-Select the sound for the alarm function.  Only Default exists out of the box but see custom files for info how to add you own alarm sounds to the list
+Select the sound for the alarm function.  Only Default exists out of the box but see [Custom files](https://github.com/msp1974/ViewAssist_Companion_App/wiki/Custom-Files) for info how to add you own alarm sounds to the list
 
 ### Assistant
 Allows you to select a specific Voice Assistant from your setup in HA for this device.  Or leave on preferred to use your default.
@@ -86,13 +86,13 @@ Allows changing of the text size to help your custom dashboards fit on the scree
 This sets the notification volume of your device (the stream that all voice responses/announcements use).
 
 ### Wake word
-Sets which wake word you want your device to response to.  Custom wake words will also appear in this list when added to the device.  See Custom Files in this wiki
+Sets which wake word you want your device to response to.  Custom wake words will also appear in this list when added to the device.  See [Custom files](https://github.com/msp1974/ViewAssist_Companion_App/wiki/Custom-Files) in this wiki
 
 ### Wake word engine
 There are 2 main wake word engine solutions (OpenWakeWord by dscripka and MicroWakeWord by the Open Home Foundation and adapted for Android by brownard).  They both have pros and cons but fundamentally, if you have a lower power device, MicroWakeWord uses about 25% of the cpu of OpenWakeWord.  Give both a try and see which is best for you, balancing detection and false detections.  It is expected that OpenWakeWord using Onnx will be removed in a future version but OpenWakeWord using TFlite will continue to be supported.  This is due to the size and memory use issues of onnx engine on lower spec devices.
 
 ### Wake word sound
-Sets the sound your device will make when the wake word is detected.  This supports custom files.  See Custom Files in this wiki
+Sets the sound your device will make when the wake word is detected.  This supports custom files.  See [Custom files](https://github.com/msp1974/ViewAssist_Companion_App/wiki/Custom-Files) in this wiki
 
 ### Wake word threshold
 Sets the accuracy level required by the wake word detection algorithm before deciding the wake word was spoken.  Make this higher if you get too many false detections and lower if you struggle to wake the device.  See the On screen diagnostics section for info on help to set this.
