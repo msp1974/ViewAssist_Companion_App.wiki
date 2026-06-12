@@ -19,6 +19,12 @@ Mute the microphone on the device.
 ### Refresh
 Refresh the browser on the device to reload the page.  Same as the swipe to refresh but can be done without touching the device.
 
+### Screen
+Turn the screen on and off
+
+### Screesaver
+Sets the brightness to minimum and adds a black overlay to the screen to give the appearence of it being off but not.  This is for some devices that do not work well when the screen is turned off.
+
 ### Sleep screen
 Turn the devices screen off
 
@@ -62,3 +68,8 @@ The speach to text sensor.  Displays the last issued voice command as heard by y
 
 ### TTS
 The text to speach sensor.  This displays the last response from your chosen conversation engine (ie HA, Gemini, ChatGPT etc)
+
+## Events
+
+### Gesture
+Raises events for screen gestures on your device.  Left, right, up, down and 1,2 or 3 fingers are supported.  These can be used to drive automations but (as of HA 2026.6) you need to enable the Purpose-specific triggers and conditions in labs to be able to do that.
