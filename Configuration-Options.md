@@ -2,18 +2,25 @@ There are a number of configuration options available in View Assist Companion A
 
 ## Configuration
 
-<img width="328" height="650" alt="image" src="https://github.com/user-attachments/assets/164b4f1a-ec70-4a3e-8e08-a79770fdded5" />
-<img width="328" height="642" alt="image" src="https://github.com/user-attachments/assets/9e54578b-390e-4eb2-afad-33e3c5d73091" />
+<img width="300" height="772" alt="vaca-0-12-0-config1" src="https://github.com/user-attachments/assets/3ec781d9-52a7-47fa-8489-ad32836d57ac" />
+<img width="306" height="741" alt="vaca-0-12-0-config2" src="https://github.com/user-attachments/assets/78e51e93-51e8-4d3f-9fd1-9641fe091799" />
+
 
 
 > [!NOTE]
 > Due to the variation in device specifications and HA setups, not all setups will support all configuration options.  See our section on known device limitations
+
+### Alarm sound
+Select the sound for the alarm function.  Only Default exists out of the box but see custom files for info how to add you own alarm sounds to the list
 
 ### Assistant
 Allows you to select a specific Voice Assistant from your setup in HA for this device.  Or leave on preferred to use your default.
 
 ### Auto brightness
 The turns on/off the auto brightness (sometimes called adaptive brightness) setting on your device.
+
+### Bump sensitivity
+Set how sensitive the bump to wake screen function is.  Only exists if the device has an accelerometer sensor.
 
 ### Continue Conversation (v0.4.0+)
 When enabled, continue conversation will always restart listening after every interaction and timeout after 5s if no further command.  With it turned off, if the response is a question, VACA will continue to listen for a response, but if the response is not a question, the interaction will end.
@@ -30,14 +37,20 @@ Once the wake word has been detected the device send your spoken commands to you
 ### Mic gain
 This will increase or reduce the microphone gain level when sending audio to HA after the wake word has been detected.  In most cases, leaving this set to 0 should be fine but you can adjust it if your conversation engine does not accurately understand what you are saying.
 
-### Motion detection (v0.8.0+ if device has a camera)
-This enables the device to use its camera to detection motion in a room.  The range of detection will vary from device to device due to the different cameras but should be fairly successful within about 3-4m of the device.  A last movement sensor is provided and you can also enable wake on motion to wake the device when motion is detected.
+### Motion detection (new functionality for v0.12.0+ if device has a camera)
+This selects the motion detection mode - Off, Motion or Face.  Motion detection will set motion detected for 10s on each motion event. It motion continues during the timeout period, the motion detected sensor will continue to show detected. Face detection will stay on detected as long as the camera detects a face in its camera view.  v0.8.0 to v0.11.3 has a switch and only supported motion detection (v0.12.0 also has a much improved motion detection function)
+
+### Motion detection sensitivity
+Adjusts the amount of motion needed to trigger a detection is motion detection mode only.  This has no effect in face detection mode.
 
 ### Music volume
 Sets the media volume on the device (the stream the media player uses when playing music.  Media player announcements use the voice volume)
 
 ### Noise suppression level
 Attempts to remove noise in the received audio (after wake word has been detected) to improve understanding.  In most cases leave this off but you can adjust to try and improve understanding of your issued command.
+
+### Quick actions (v0.12.0+)
+Whenter to enable the quick actions function.  The quick actions are displayed on a bottom sheet popup by swiping up fro the bottom of the screen with 2 fingers.  See Quick Actions in this wiki.  Note, this also replaces swipe to refesh function in versions prior to v0.12.0
 
 ### Screen always on
 Prevent the screen from going to sleep when the app is in the foreground.  Switching it off will allow the device to sleep according to its display sleep settings.
@@ -57,26 +70,32 @@ Many Android devices have proximity sensors.  They are the sensors that turn you
 ### Screen on with wake word
 If your screen is off, when the wake word is detected, the screen will be turned on.  How long it stays on for is controlled by Keep screen on setting, the display timeout setting on your device or use of the Sleep screen button.
 
+### Screen orientation
+Sets the screen orientation or leaves on auto to let Android control it.  Designed for some devices that do not handle this correctly on their own.
+
 ### Screen timeout
 How long to wait before automatically turning the screen off.  For this to work, Screen always on must be turned off.
 
-### Swipe to refresh
+### Swipe to refresh (removed in v0.12.0)
 This enables a swipe down on the device screen to reload the browser page.
+
+### Text size
+Allows changing of the text size to help your custom dashboards fit on the screen better.  Setting to 0 will use default setting for webview.
 
 ### Voice volume
 This sets the notification volume of your device (the stream that all voice responses/announcements use).
 
 ### Wake word
-Sets which wake word you want your device to response to.
+Sets which wake word you want your device to response to.  Custom wake words will also appear in this list when added to the device.  See Custom Files in this wiki
 
 ### Wake word engine
-There are 2 main wake word engine solutions (OpenWakeWord by dscripka and MicroWakeWord by the Open Home Foundation and adapted for Android by brownard).  They both have pros and cons but fundamentally, if you have a lower power device, MicroWakeWord uses about 25% of the cpu of OpenWakeWord.  Give both a try and see which is best for you, balancing detection and false detections.
+There are 2 main wake word engine solutions (OpenWakeWord by dscripka and MicroWakeWord by the Open Home Foundation and adapted for Android by brownard).  They both have pros and cons but fundamentally, if you have a lower power device, MicroWakeWord uses about 25% of the cpu of OpenWakeWord.  Give both a try and see which is best for you, balancing detection and false detections.  It is expected that OopenWakeWord using Onnx will be removed in a future version but OpenWakeWord using TFlite will continue to be supported.  This is due to the size and memory use issues of onnx engine on lower spec devices.
 
 ### Wake word sound
-Sets the sound your device will make when the wake word is detected
+Sets the sound your device will make when the wake word is detected.  This supports custom files.  See Custom Files in this wiki
 
 ### Wake word threshold
 Sets the accuracy level required by the wake word detection algorithm before deciding the wake word was spoken.  Make this higher if you get too many false detections and lower if you struggle to wake the device.  See the On screen diagnostics section for info on help to set this.
 
-### Zoom (v0.6.0+)
+### Zoom level (v0.6.0+)
 This will allow changing the default zoom level of views.  Only really has an effect on views that are not part of VA and on the menu/tab bar.  Set to 0 to use the HA viewport settings (default zoom level).
