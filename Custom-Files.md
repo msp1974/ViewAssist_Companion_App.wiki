@@ -11,7 +11,7 @@ In order to use a custom file, you just need to drop it into the correct directo
 Once files have been downloaded to your device, you should be able to select them in the relevant selector in Home Assistant.
 
 > [!IMPORTANT]
-> You must store the correct files in the correct directory.  MicroWakeWord you must store the tflite and json files.  OpenWakeWord will accept an onnx file or a tflite file (but you must have the correct engine selected for it to show in the available wake words).  Alarm and wake sounds must be wav or mp3 files.
+> You must store the correct files in the correct directory.  MicroWakeWord you must store the tflite and json files.  OpenWakeWord will accept an onnx file or a OWW tflite file (do not try to use MicroWakeWord tflite files with OpenWakeWord as they will not work and you must have the correct engine for the OpenWakeWord file type selected for it to show in the available wake words).  Alarm and wake sounds must be wav or mp3 files.
 
 ## Managing Custom Files
 
