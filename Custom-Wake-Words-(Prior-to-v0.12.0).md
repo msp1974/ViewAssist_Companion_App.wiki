@@ -1,7 +1,8 @@
-## For v0.12.0 and above, see Custom Files as the new way to set custom wake words, wake sounds and alarm sounds
+> [!NOTE]
+> For v0.12.0 and above, see Custom Files as the new way to set custom wake words, wake sounds and alarm sounds
 
 
-### Requires a minimum of v0.6.0 (Android 8, 8.1 & 9) or 0.6.1 (Android 10+)
+## Requires a minimum of v0.6.0 (Android 8, 8.1 & 9) or 0.6.1 (Android 10+)
 
 > [!IMPORTANT]
 > This app and integration does not help you create new wake words but allows use of any onnx wake word file designed for OpenWakeWord.  The quality of community wake word files can be very varied and no support will be given for detection issues relating to custom wake words.  Equally, creating your own wake word is an advanced topic and will take some time to do.
