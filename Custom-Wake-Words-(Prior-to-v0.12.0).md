@@ -1,3 +1,6 @@
+## For v0.12.0 and above, see Custom Files as the new way to set custom wake words, wake sounds and alarm sounds
+
+
 ## Requires a minimum of v0.6.0 (Android 8, 8.1 & 9) or 0.6.1 (Android 10+)
 
 > [!IMPORTANT]
