@@ -15,7 +15,7 @@ Once files have been downloaded to your device, you should be able to select the
 
 ## Managing Custom Files
 
-There is a screen on the VACA device to be able to see and manage the local custom files.  If you are on the Waiting connection screen, select the cog button and Manage Custom Files menu option from the VACA settings menu.
+There is a screen on the VACA device to be able to see and manage the local custom files.  If you are on the Waiting connection screen, select the cog button, from the webview screen use the QuickAction menu and select settings. Select Manage Custom Files option.
 
 <img width="800" height="500" alt="image" src="https://github.com/user-attachments/assets/e29306a9-0366-4abc-98d6-cf024f492dac" />
 
