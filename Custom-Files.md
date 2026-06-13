@@ -20,3 +20,7 @@ There is a screen on the VACA device to be able to see and manage the local cust
 <img width="800" height="500" alt="image" src="https://github.com/user-attachments/assets/e29306a9-0366-4abc-98d6-cf024f492dac" />
 
 From here you can delete individual files, hold to select multiple files for deletion or click the sync button in the top right corner to redownload all available files.
+
+## Notes about custom files
+- Being able to use your own wake words is one of the benfits over the likes of Alexa or Google Home.  However, custom wake words provided on the various community sites or created by yourself can vary in quality a lot and can be trained with particular accents and therefore work well for some but not others.  If you are having issues, ensure that you test with one of the built in ones to ensure it is not your selected wake word model tha is a fault.
+- Wake word sound files should be short.  While this sound is playing (to improve command detection by STT engines) the app is not listening.  If you have long files or files with amounts of silence at the end, you may get frustrated at the pause needed before you can issue a command.
