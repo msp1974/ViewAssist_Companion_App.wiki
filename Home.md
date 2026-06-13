@@ -10,6 +10,7 @@
 * [Custom Files - v0.12+](https://github.com/msp1974/ViewAssist_Companion_App/wiki/Custom-Files)
 * [Settings Menu](https://github.com/msp1974/ViewAssist_Companion_App/wiki/Settings-Menu)
 * [FAQs](https://github.com/msp1974/ViewAssist_Companion_App/wiki/FAQs)
+* [Troubleshooting Advice](https://github.com/msp1974/ViewAssist_Companion_App/wiki/Troubleshooting)
 
 ## Specific Help Topics
 * [Wake Word Detection & Voice Recognition](https://github.com/msp1974/ViewAssist_Companion_App/wiki/Wake-Word-Detection-&-Voice-Recognition)
