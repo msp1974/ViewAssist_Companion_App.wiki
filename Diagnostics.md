@@ -1,13 +1,17 @@
-We have added a feature to provide an overlay on the screen, displaying microphone audio level and wake word detection value to aide with voice issues - be it not hearing wake word, too many false positives, poor interpretation of commands or just pure geeky interest!
+We have added a feature to provide an overlay on the screen, displaying motion/face detection, microphone audio level and wake word detection value to aide with voice issues - be it not hearing wake word, too many false positives, poor interpretation of commands or just pure geeky interest!
 
 <p align="center">
-  <img width="416" height="123" alt="image" src="https://github.com/user-attachments/assets/38b41e8a-2650-48fd-9184-8020c3305c9d" />
+  <img width="800" height="160" alt="image" src="https://github.com/user-attachments/assets/33ded3d7-b5e6-4f25-8fa3-39405b27e4b5" />
 </p>
 
 
 This feature can be enabled/disabled using the `On screen diagnostics` switch entity in the VACA integration device.
 
 Please read the below to understand what this is showing you.
+
+## Motion detection
+
+Motion detection is only available when the device has a supported front facing camera.  This overlay will show when motion detection is enabled and turn green when detected.  If the mode is set to Face detection, it will stay green as long as it detects a face.
 
 ## Microphone audio level
 
