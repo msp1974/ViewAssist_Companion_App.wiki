@@ -3,7 +3,7 @@ New in v0.9.0 is the ability to rename your device to be a more recognisable nam
 > [!IMPORTANT]
 > Changing the device UUID requires readding the device to the VACA integration and reconfiguring the accompanying View Assist instance/config.
 
-If installing your device for the first time, before you add the device to the VACA integration, you can click on the Device UUID info on the screen and you will be presented with an edit box.  For v0.12.0, do this via the cog button on the waiting connection screen.
+If installing your device for the first time, before you add the device to the VACA integration, you can click on the Device UUID info on the screen and you will be presented with an edit box.  For v0.12.0+, do this via the cog button on the waiting connection screen.
 
 <img width="426" height="265" alt="image" src="https://github.com/user-attachments/assets/14ae3797-9fdf-45a6-a104-7f254cb12ca7" />
 
