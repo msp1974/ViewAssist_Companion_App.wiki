@@ -3,7 +3,7 @@
 ## Contents
 * [Getting started / Installation](https://github.com/msp1974/ViewAssist_Companion_App/wiki/Getting-Started)
 * [Configuration Options](https://github.com/msp1974/ViewAssist_Companion_App/wiki/Configuration-Options)
-* [Sensors and Controls](https://github.com/msp1974/ViewAssist_Companion_App/wiki/Sensors-&-Controls)
+* [Sensors, Controls & Events](https://github.com/msp1974/ViewAssist_Companion_App/wiki/Controls,-Sensors-and-Events)
 * [Diagnostics](https://github.com/msp1974/ViewAssist_Companion_App/wiki/Diagnostics)
 * [Working with View Assist](https://github.com/msp1974/ViewAssist_Companion_App/wiki/Working-with-View-Assist)
 * [Custom Wake Words](https://github.com/msp1974/ViewAssist_Companion_App/wiki/Custom-Wake-Words)
