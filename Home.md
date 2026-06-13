@@ -6,7 +6,9 @@
 * [Sensors, Controls & Events](https://github.com/msp1974/ViewAssist_Companion_App/wiki/Controls,-Sensors-and-Events)
 * [Diagnostics](https://github.com/msp1974/ViewAssist_Companion_App/wiki/Diagnostics)
 * [Working with View Assist](https://github.com/msp1974/ViewAssist_Companion_App/wiki/Working-with-View-Assist)
-* [Custom Wake Words](https://github.com/msp1974/ViewAssist_Companion_App/wiki/Custom-Wake-Words)
+* [Custom Wake Words - v0.11 and prior](https://github.com/msp1974/ViewAssist_Companion_App/wiki/Custom-Wake-Words)
+* [Custom Files - v0.12+](https://github.com/msp1974/ViewAssist_Companion_App/wiki/Custom-Files)
+* [Settings Menu](https://github.com/msp1974/ViewAssist_Companion_App/wiki/Settings-Menu)
 * [FAQs](https://github.com/msp1974/ViewAssist_Companion_App/wiki/FAQs)
 
 ## Specific Help Topics
