@@ -2,7 +2,7 @@
 
 This is caused by your HA server not connecting to the device.  Check the following things:
 1. The entry in the VACA integration in HA is not disabled
-2. If you device has changed IP address, HA will nto be able to find it.  Delete the instance in Devices & Services -> View Assist Companion App integration and you should see a discovered device to re-add
+2. If your device has changed IP address, HA will no longer be able to find it.  Delete the instance in Devices & Services -> View Assist Companion App integration and you should see a discovered device to re-add
 3. If you HA server has changed IP.  The device is pair to the first HA server that connected to it to prevent connection from other servers by error.  You need to unpair the device by selecting this from the cog menu.
 
 ## When VACA connects it cannot load my dashboard
