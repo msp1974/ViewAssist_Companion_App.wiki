@@ -9,7 +9,7 @@ On the waiting connection screen the settings menu is accessed by clicking on th
 <img width="800" height="500" alt="image" src="https://github.com/user-attachments/assets/2f17a293-aeb3-460a-8e55-1234dfeb944a" />
 
 
-On the webview screen, you can access the settings via the Quick Actions bottom sheet (2 finger swipe up form the bottom of the screen).
+On the webview screen, you can access the settings via the [Quick Actions](https://github.com/msp1974/ViewAssist_Companion_App/wiki/Quick-Actions) bottom sheet (2 finger swipe up form the bottom of the screen).
 
 <img width="800" height="500" alt="image" src="https://github.com/user-attachments/assets/5fd97733-1098-4102-9c5b-3b4814a24550" />
 
