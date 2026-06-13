@@ -4,7 +4,7 @@ As with other parts of VACA, if your device does not support a function that a s
 
 Also of note is that some functions are only available if the settings menu is access from the Waiting Connection screen as the satellite cannot be running to make these changes.
 
-On the waiting connection screen the settings menu is accessed by clicking on the cog floating button.
+On the waiting connection screen the settings menu is accessed by clicking on the cog floating button
 <img width="800" height="500" alt="image" src="https://github.com/user-attachments/assets/2f17a293-aeb3-460a-8e55-1234dfeb944a" />
 
 
