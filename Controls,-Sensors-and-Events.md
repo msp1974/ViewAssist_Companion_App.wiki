@@ -22,7 +22,7 @@ Refresh the browser on the device to reload the page.  Same as the swipe to refr
 ### Screen
 Turn the screen on and off
 
-### Screesaver
+### Screensaver
 Sets the brightness to minimum and adds a black overlay to the screen to give the appearence of it being off but not.  This is for some devices that do not work well when the screen is turned off.
 
 ### Sleep screen
