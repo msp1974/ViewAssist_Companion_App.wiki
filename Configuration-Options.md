@@ -17,7 +17,7 @@ Select the sound for the alarm function.  Only Default exists out of the box but
 Allows you to select a specific Voice Assistant from your setup in HA for this device.  Or leave on preferred to use your default.
 
 ### Auto brightness
-The turns on/off the auto brightness (sometimes called adaptive brightness) setting on your device.
+Turns on/off the auto brightness (sometimes called adaptive brightness) setting on your device.
 
 ### Bump sensitivity
 Set how sensitive the bump to wake screen function is.  Only exists if the device has an accelerometer sensor.
@@ -26,22 +26,22 @@ Set how sensitive the bump to wake screen function is.  Only exists if the devic
 When enabled, continue conversation will always restart listening after every interaction and timeout after 5s if no further command.  With it turned off, if the response is a question, VACA will continue to listen for a response, but if the response is not a question, the interaction will end.
 
 ### Dark mode
-This sets your HA theme to dark mode (check your theme supports this)
+Sets your HA theme to dark mode (check your theme supports this)
 
 ### Ducking volume
 Set the volume level the device will reduce any playing music to during a voice conversation/interaction/notification etc
 
 ### Finished speaking detection
-Once the wake word has been detected the device send your spoken commands to your chosen conversation engine (as configured in your Voice Assistants settings in HA).  This determines the setting it will use to decide when you have finihsed speaking the command.
+Once the wake word has been detected the device will send your spoken commands to your chosen conversation engine (as configured in your Voice Assistants settings in HA).  This determines the setting it will use to decide when you have finihsed speaking the command.
 
 ### Mic gain
-This will increase or reduce the microphone gain level when sending audio to HA after the wake word has been detected.  In most cases, leaving this set to 0 should be fine but you can adjust it if your conversation engine does not accurately understand what you are saying.
+This will increase or reduce the microphone auto gain level. In most cases, leaving this set to 0 should be fine but you can adjust it if your conversation engine does not accurately understand what you are saying.
 
 ### Motion detection (new functionality for v0.12.0+ if device has a camera)
-This selects the motion detection mode - Off, Motion or Face.  Motion detection will set motion detected for 10s on each motion event. It motion continues during the timeout period, the motion detected sensor will continue to show detected. Face detection will stay on detected as long as the camera detects a face in its camera view.  v0.8.0 to v0.11.3 has a switch and only supported motion detection (v0.12.0 also has a much improved motion detection function)
+This selects the motion detection mode - Off, Motion or Face.  Motion detection will set motion detected for 10s on each motion event. If motion continues during the timeout period, the motion detected sensor will continue to show detected. Face detection will stay on detected as long as the camera detects a face in its camera view.  v0.8.0 to v0.11.3 has a switch and only supports motion detection (v0.12.0 also has a much improved motion detection function with low light support)
 
 ### Motion detection sensitivity
-Adjusts the amount of motion needed to trigger a detection is motion detection mode only.  This has no effect in face detection mode.
+Adjusts the amount of motion needed to trigger a detection in motion detection mode.  This has no effect in face detection mode.
 
 ### Music volume
 Sets the media volume on the device (the stream the media player uses when playing music.  Media player announcements use the voice volume)
@@ -50,13 +50,13 @@ Sets the media volume on the device (the stream the media player uses when playi
 Attempts to remove noise in the received audio (after wake word has been detected) to improve understanding.  In most cases leave this off but you can adjust to try and improve understanding of your issued command.
 
 ### Quick actions (v0.12.0+)
-Whenter to enable the quick actions function.  The quick actions are displayed on a bottom sheet popup by swiping up fro the bottom of the screen with 2 fingers.  See Quick Actions in this wiki.  Note, this also replaces swipe to refesh function in versions prior to v0.12.0
+Enable the quick actions function.  The quick actions are displayed on a bottom sheet popup by swiping up from the bottom of the screen with 2 fingers.  See Quick Actions in this wiki.  Note, this also replaces swipe to refesh function in versions prior to v0.12.0
 
 ### Screen always on
 Prevent the screen from going to sleep when the app is in the foreground.  Switching it off will allow the device to sleep according to its display sleep settings.
 
 ### Screen brightness
-This adjusts the brightness level of your screen.  There is a lot of variation in how this is implemented across different devices.  On some devices, setting to 0 will turn the screen off and on others it will only redcue the brightness to a lower level. Also, some devices will not adjust the brightness level when Auto brightness is set, whereas others will.
+Adjusts the brightness level of your screen.  There is a lot of variation in how this is implemented across different devices.  On some devices, setting to 0 will turn the screen off and on others it will only redcue the brightness to a lower level. Also, some devices will not adjust the brightness level when Auto brightness is set, whereas others will.
 
 ### Screen on with bump (v0.8.0+ and only devices with accelerometer)
 Due to many devices turning off the touch screen when in sleep mode, this attempts to make a wake on touch sensor.  It uses the devices accelerometer to detect the motion from a 'bump' on the device.  This may not work well with wall mounted or other fixed devices as they may not move enough to register a bump.
