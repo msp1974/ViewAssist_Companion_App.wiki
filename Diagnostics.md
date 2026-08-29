@@ -1,7 +1,7 @@
-We have added a feature to provide an overlay on the screen, displaying motion/face detection, microphone audio level and wake word detection value to aide with voice issues - be it not hearing wake word, too many false positives, poor interpretation of commands or just pure geeky interest!
+We have added a feature to provide an overlay on the screen, displaying information about the mic source and level, wake word and detection scores, motion/face detection, a chat log and the ability to record and playback a voice interaction.  All to aide with voice issues - be it not hearing wake word, too many false positives, poor interpretation of commands or just pure geeky interest!
 
 <p align="center">
-  <img width="800" height="160" alt="image" src="https://github.com/user-attachments/assets/33ded3d7-b5e6-4f25-8fa3-39405b27e4b5" />
+  <img width="800" height="500" alt="image" src="https://github.com/user-attachments/assets/dfa86c35-2799-4163-87be-90dce1c0b264" />
 </p>
 
 
