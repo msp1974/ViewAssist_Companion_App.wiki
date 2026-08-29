@@ -4,8 +4,11 @@ Besides the many configuration options, View Assist Companion App provides a num
 
 <img width="336" height="577" alt="image" src="https://github.com/user-attachments/assets/8a628cd7-d4a4-4a37-abf3-ea0130d6be3d" />
 
-### Alarm (v0.6.0+)
+### Alarm
 This enables/disables the inbuilt alarm sound on the VACA app.  It is primarily designed for use with automations for things like timers but can be used however you wish.
+
+### Alarm volume
+Adjust the alarm volume for the alarm as enabled by the above switch
 
 ### Do not disturb
 This will turn off all sound on the device but keep the microphone active
