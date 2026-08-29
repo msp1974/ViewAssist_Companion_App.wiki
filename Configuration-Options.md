@@ -13,6 +13,9 @@ There are a number of configuration options available in View Assist Companion A
 ### Alarm sound
 Select the sound for the alarm function.  Only Default exists out of the box but see [Custom files](https://github.com/msp1974/ViewAssist_Companion_App/wiki/Custom-Files) for info how to add you own alarm sounds to the list
 
+### Alarm volume
+Adjust the alarm volume for the alarm as enabled by the alarm switch
+
 ### Assistant
 Allows you to select a specific Voice Assistant from your setup in HA for this device.  Or leave on preferred to use your default.
 
