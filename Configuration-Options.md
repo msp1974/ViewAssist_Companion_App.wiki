@@ -25,7 +25,7 @@ Turns on/off the auto brightness (sometimes called adaptive brightness) setting 
 ### Bump sensitivity
 Set how sensitive the bump to wake screen function is.  Only exists if the device has an accelerometer sensor.
 
-### Continue Conversation (v0.4.0+)
+### Continue Conversation
 When enabled, continue conversation will always restart listening after every interaction and timeout after 5s if no further command.  With it turned off, if the response is a question, VACA will continue to listen for a response, but if the response is not a question, the interaction will end.
 
 ### Dark mode
@@ -79,9 +79,6 @@ Sets the screen orientation or leaves on auto to let Android control it.  Design
 ### Screen timeout
 How long to wait before automatically turning the screen off.  For this to work, Screen always on must be turned off.
 
-### Swipe to refresh (removed in v0.12.0)
-This enables a swipe down on the device screen to reload the browser page.
-
 ### Text size
 Allows changing of the text size to help your custom dashboards fit on the screen better.  Setting to 0 will use default setting for webview.
 
@@ -100,5 +97,5 @@ Sets the sound your device will make when the wake word is detected.  This suppo
 ### Wake word threshold
 Sets the accuracy level required by the wake word detection algorithm before deciding the wake word was spoken.  Make this higher if you get too many false detections and lower if you struggle to wake the device.  See the On screen diagnostics section for info on help to set this.
 
-### Zoom level (v0.6.0+)
+### Zoom level
 This will allow changing the default zoom level of views.  Only really has an effect on views that are not part of VA and on the menu/tab bar.  Set to 0 to use the HA viewport settings (default zoom level).
