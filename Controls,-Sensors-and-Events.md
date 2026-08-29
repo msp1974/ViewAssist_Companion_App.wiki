@@ -25,14 +25,8 @@ Turn the screen on and off
 ### Screensaver
 Sets the brightness to minimum and adds a black overlay to the screen to give the appearence of it being off but not.  This is for some devices that do not work well when the screen is turned off.
 
-### Sleep screen
-Turn the devices screen off
-
 ### Wake
 Wake the device.  Same as the device detecting the wake word but without needing to say the wake word.  Once woken, you can issue a voice command to the device.
-
-### Wake screen
-Turn the devices screen on
 
 
 ## Sensors
@@ -60,9 +54,6 @@ The detected light level from your device.  This can be used in automations that
 ### Orientation
 The orientation of the device.  This can be used to display a different dashboard depending on the device orientation.
 
-### Screen
-Shows the current status of the screen, either on or off.  Note: On some devices when using the sleep screen button, the screen will go black but it can take 10-15s to actually turn off.  This sensor may exhibit a delay in registering a screen off event on this basis.
-
 ### STT
 The speach to text sensor.  Displays the last issued voice command as heard by your chosen STT engine.
 
@@ -72,4 +63,4 @@ The text to speach sensor.  This displays the last response from your chosen con
 ## Events
 
 ### Gesture
-Raises events for screen gestures on your device.  Left, right, up, down and 1,2 or 3 fingers are supported.  These can be used to drive automations but (as of HA 2026.6) you need to enable the Purpose-specific triggers and conditions in labs to be able to do that.
+Raises events for screen gestures on your device.  Left, right, up, down and 1,2 or 3 fingers are supported.  These can be used to drive automations.  Prior to HA 2026.8 you need to enable the Purpose-specific triggers and conditions in labs to be able to do that.
