@@ -2,7 +2,7 @@ Besides the many configuration options, View Assist Companion App provides a num
 
 ## Controls
 
-<img width="336" height="577" alt="image" src="https://github.com/user-attachments/assets/8a628cd7-d4a4-4a37-abf3-ea0130d6be3d" />
+<img width="360" height="446" alt="image" src="https://github.com/user-attachments/assets/8d0227a9-237d-4a36-a02c-1defe0942a45" />
 
 ### Alarm
 This enables/disables the inbuilt alarm sound on the VACA app.  It is primarily designed for use with automations for things like timers but can be used however you wish.
@@ -36,8 +36,11 @@ Wake the device.  Same as the device detecting the wake word but without needing
 ### Battery
 Shows battery charge level on devices with batteries.
 
-### Batter charging
+### Battery charging
 Shows if the battery is charging on devices with batteries.
+
+### Camera
+A camera entity to view a stream from the device camera
 
 ### Current path
 Shows the current url path of the devices webview
@@ -50,6 +53,9 @@ Shows the last time motion was detected.  Requires motion detection to be suppor
 
 ### Light level
 The detected light level from your device.  This can be used in automations that depend on light or dark in a room.
+
+### Motion
+If motion is currently detected (motion detection must be supported and enabled)
 
 ### Orientation
 The orientation of the device.  This can be used to display a different dashboard depending on the device orientation.
@@ -64,3 +70,6 @@ The text to speach sensor.  This displays the last response from your chosen con
 
 ### Gesture
 Raises events for screen gestures on your device.  Left, right, up, down and 1,2 or 3 fingers are supported.  These can be used to drive automations.  Prior to HA 2026.8 you need to enable the Purpose-specific triggers and conditions in labs to be able to do that.
+
+### Proximity
+Raises events for proximity detection if the device has a proximity sensor
