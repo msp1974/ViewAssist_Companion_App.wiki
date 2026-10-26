@@ -57,6 +57,7 @@ The integration and Android application together have the following features:
   * Orientation
   * Speach to Text for displaying what you last said
   * Text to speech for the last voice response
+- Actions to use in automations
 - Supports BT, USB and wired mics and speakers (selectable)
 - Huge number of different configuration options to customise your experience and device
 - A simple app launcher to quickly access installed apps when VACA is set as the launcher app
