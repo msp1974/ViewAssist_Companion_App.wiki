@@ -1,6 +1,13 @@
-There are a number of configuration options available in View Assist Companion App. It should work well with the default settings, but below is what each one does.
+There are a number of configuration options available in View Assist Companion App. It should work well with the default settings, but below is what each one does.  These settings are all available in the Home Assistant device settings and the majority are also available in the Quick Actions -> Menu -> Configuration option.
+
+
 
 ## Configuration
+
+<img width="480" height="300" alt="image" src="https://github.com/user-attachments/assets/bb461af9-751b-446f-83a5-c8352ba3a62a" />
+
+
+***
 
 <img width="358" height="977" alt="image" src="https://github.com/user-attachments/assets/167a6a63-eebc-4b9a-baff-509e78e56a69" />
 <img width="362" height="872" alt="image" src="https://github.com/user-attachments/assets/8da86fe9-a689-4e16-8418-3f4fcd3e076b" />
