@@ -49,7 +49,7 @@ From the same screen, click Add Integration, search for View Assist Companion Ap
 
 If you have correctly installed and setup this integration for the first time, you should expect your device to be displaying the Home Assistant login page. If it is displaying the 'Waiting for connection' screen, it is likley you have not correctly added the device to the VACA integration.
 
-<img width="480" height="300" alt="image" src="https://github.com/user-attachments/assets/79e9cf5d-2f12-4678-9fcd-64e6a4d2e494" />
+<img width="480" height="300" alt="image" src="https://github.com/user-attachments/assets/017ceb3e-6c95-4c41-91c6-4d69fad5757f" />
 <img width="480" height="300" alt="image" src="https://github.com/user-attachments/assets/1a479d9f-76e9-4714-8d4b-3616699fd552" />
 
 
