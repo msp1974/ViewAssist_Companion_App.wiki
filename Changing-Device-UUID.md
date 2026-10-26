@@ -1,5 +1,3 @@
-New in v0.9.0 is the ability to rename your device to be a more recognisable name from the hex string or serial id.
-
 > [!IMPORTANT]
 > Changing the device UUID requires readding the device to the VACA integration and reconfiguring the accompanying View Assist instance/config.
 
