@@ -8,7 +8,7 @@
 * [Working with View Assist](https://github.com/msp1974/ViewAssist_Companion_App/wiki/Working-with-View-Assist)
 * [Custom Wake Words - v0.11 and prior](https://github.com/msp1974/ViewAssist_Companion_App/wiki/Custom-Wake-Words)
 * [Custom Files - v0.12+](https://github.com/msp1974/ViewAssist_Companion_App/wiki/Custom-Files)
-* [Settings Menu](https://github.com/msp1974/ViewAssist_Companion_App/wiki/Settings-Menu)
+* [On Device Menu](https://github.com/msp1974/ViewAssist_Companion_App/wiki/Settings-Menu)
 * [FAQs](https://github.com/msp1974/ViewAssist_Companion_App/wiki/FAQs)
 * [Troubleshooting Advice](https://github.com/msp1974/ViewAssist_Companion_App/wiki/Troubleshooting)
 
@@ -57,7 +57,8 @@ The integration and Android application together have the following features:
   * Speach to Text for displaying what you last said
   * Text to speech for the last voice response
 - Supports BT, USB and wired mics and speakers (selectable)
-- Huge number of different configuration options to customise your experience and device.
+- Huge number of different configuration options to customise your experience and device
+- A simple app launcher to quickly access installed apps when VACA is set as the launcher app
 - Provides in app updates for new versions
 - And much more!
 
