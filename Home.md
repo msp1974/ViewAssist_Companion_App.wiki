@@ -1,5 +1,8 @@
 # Welcome to the View Assist Companion App Wiki!
 
+<img width="800" height="500" alt="image" src="https://github.com/user-attachments/assets/11f6c41e-4655-425b-8259-81c9b34154d4" />
+
+
 ## Contents
 * [Getting started / Installation](https://github.com/msp1974/ViewAssist_Companion_App/wiki/Getting-Started)
 * [Configuration Options](https://github.com/msp1974/ViewAssist_Companion_App/wiki/Configuration-Options)
