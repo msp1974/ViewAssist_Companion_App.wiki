@@ -33,22 +33,31 @@ The integration and Android application together have the following features:
 - Provides support for voice integration, sound and display to a HA server setup
 - Voice features:
   * On device wake word removing network streaming and the need for open wake word or similar
-  * Choose from 6 different wake words ([plus add your own](https://github.com/msp1974/ViewAssist_Companion_App/wiki/Custom-Wake-Words))
-  * Choose from 4 different wake word detection sounds (or no sound)
+  * Supports OpenWakeWord (onnx and tflite) and MicroWakeWord engines
+  * Choose from built in wake words or provide your own custom ones
 - Display features:
   * Auto loading of HA dashboard without config
   * Control screen brightness and auto brightness
   * Control screen with screen always on, timeout, on/off
-  * Turn screen on with motion, proximity, bump
+  * Turn screen on with wake word, motion, proximity and bump
   * Set light/dark mode
-- Provides Media player
-- Provides volume controls for voice and music
+  * Supports gesture events for driving your automations
+- Provides Media player and Sendspin support
+- Camera stream from device camera
+- BTProxy support
+- Provides volume controls for voice, music and alarms
 - Provides sensors available on the device (all subject to device support)
   * Battery
   * Battery charging
+  * Current path for webview
+  * Last motion
   * Light level
   * Motion
-- Provides sensors for voice commands and responses
+  * Orientation
+  * Speach to Text for displaying what you last said
+  * Text to speech for the last voice response
+- Supports BT, USB and wired mics and speakers (selectable)
+- Huge number of different configuration options to customise your experience and device.
 - Provides in app updates for new versions
 - And much more!
 
@@ -58,19 +67,20 @@ VACA should run on most Android devices with Android 8 and above.  It is highly 
 
 It has been tested on the following devices:
 
+- Amazon Echo 5 Gen1*
+- Amazon Echo 8 Gen1*
 - Lenovo ThinkSmart View
 - Lenovo Smart Display 10"
 - Lenovo Smart Clock 2 (some out of memory issues reported)
-- Samsung S24
-- Samsung Tab6
+- Samsung S24/25
+- Samsung Tab S6/A9
 - Xiaomi Smart Clock
 
 And known to work on from our community (by no means exhaustive)
 
 - Amazon Fire 8 (2021)
 - Amazon Fire 10 (2022)
-- Amazon Echo Show 5*
-- Amazon Echo Show 8*
+- Amazon Echo Show 5 Gen2*
 - Sonoff NSPanel Pro
 - Samsung Galaxy Tab A8
 - Surface Duo 2
