@@ -2,10 +2,8 @@ There are a number of configuration options available in View Assist Companion A
 
 ## Configuration
 
-<img width="300" height="772" alt="vaca-0-12-0-config1" src="https://github.com/user-attachments/assets/3ec781d9-52a7-47fa-8489-ad32836d57ac" />
-<img width="306" height="741" alt="vaca-0-12-0-config2" src="https://github.com/user-attachments/assets/78e51e93-51e8-4d3f-9fd1-9641fe091799" />
-
-
+<img width="358" height="977" alt="image" src="https://github.com/user-attachments/assets/167a6a63-eebc-4b9a-baff-509e78e56a69" />
+<img width="362" height="872" alt="image" src="https://github.com/user-attachments/assets/8da86fe9-a689-4e16-8418-3f4fcd3e076b" />
 
 > [!NOTE]
 > Due to the variation in device specifications and HA setups, not all setups will support all configuration options.  See our section on known device limitations
@@ -19,8 +17,17 @@ Adjust the alarm volume for the alarm as enabled by the alarm switch
 ### Assistant
 Allows you to select a specific Voice Assistant from your setup in HA for this device.  Or leave on preferred to use your default.
 
+### Audio Input
+Allows selecting the mic input if multiple options are available (ie BT, USB etc)
+
+### Audio Output
+Allows selecting the speaker output if multiple options are available (ie BT, USB etc)
+
 ### Auto brightness
 Turns on/off the auto brightness (sometimes called adaptive brightness) setting on your device.
+
+### Bluetooth Proxy
+Enables and disables the BTProxy function
 
 ### Bump sensitivity
 Set how sensitive the bump to wake screen function is.  Only exists if the device has an accelerometer sensor.
@@ -40,7 +47,7 @@ Once the wake word has been detected the device will send your spoken commands t
 ### Mic gain
 This will increase or reduce the microphone auto gain level. In most cases, leaving this set to 0 should be fine but you can adjust it if your conversation engine does not accurately understand what you are saying.
 
-### Motion detection (new functionality for v0.12.0+ if device has a camera)
+### Motion detection (if device has a supported camera)
 This selects the motion detection mode - Off, Motion or Face.  Motion detection will set motion detected for 10s on each motion event. If motion continues during the timeout period, the motion detected sensor will continue to show detected. Face detection will stay on detected as long as the camera detects a face in its camera view.  v0.8.0 to v0.11.3 has a switch and only supports motion detection (v0.12.0 also has a much improved motion detection function with low light support)
 
 ### Motion detection sensitivity
@@ -52,7 +59,7 @@ Sets the media volume on the device (the stream the media player uses when playi
 ### Noise suppression level
 Attempts to remove noise in the received audio (after wake word has been detected) to improve understanding.  In most cases leave this off but you can adjust to try and improve understanding of your issued command.
 
-### Quick actions (v0.12.0+)
+### Quick actions
 Enable the quick actions function.  The quick actions are displayed on a bottom sheet popup by swiping up from the bottom of the screen with 2 fingers.  See Quick Actions in this wiki.  Note, this also replaces swipe to refesh function in versions prior to v0.12.0
 
 ### Screen always on
@@ -79,8 +86,20 @@ Sets the screen orientation or leaves on auto to let Android control it.  Design
 ### Screen timeout
 How long to wait before automatically turning the screen off.  For this to work, Screen always on must be turned off.
 
+### Sendspin Enabled
+Enables and disables Sendspin support
+
+### Sendspin media overlay
+Displays a media overlay when Sendspin is playing.
+
+### Show status bar
+Shows or hides the Android status bar on devices.
+
 ### Text size
 Allows changing of the text size to help your custom dashboards fit on the screen better.  Setting to 0 will use default setting for webview.
+
+### Video stream enabled
+Enables and disables the camera video rtsp stream function
 
 ### Voice volume
 This sets the notification volume of your device (the stream that all voice responses/announcements use).
