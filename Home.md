@@ -13,6 +13,7 @@
 * [Custom Wake Words - v0.11 and prior](https://github.com/msp1974/ViewAssist_Companion_App/wiki/Custom-Wake-Words)
 * [Custom Files - v0.12+](https://github.com/msp1974/ViewAssist_Companion_App/wiki/Custom-Files)
 * [On Device Menu](https://github.com/msp1974/ViewAssist_Companion_App/wiki/Settings-Menu)
+* [Experimental Features](https://github.com/msp1974/ViewAssist_Companion_App/wiki/Experimental-Features)
 * [FAQs](https://github.com/msp1974/ViewAssist_Companion_App/wiki/FAQs)
 * [Troubleshooting Advice](https://github.com/msp1974/ViewAssist_Companion_App/wiki/Troubleshooting)
 
